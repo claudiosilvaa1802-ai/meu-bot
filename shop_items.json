@@ -1,0 +1,55 @@
+[
+  {"id":"food_ration","name":"Food Ration","price":5},
+  {"id":"water_bottle","name":"Water Bottle","price":3},
+  {"id":"canned_food","name":"Canned Food","price":7},
+  {"id":"fruit_pack","name":"Fruit Pack","price":6},
+  {"id":"meat_pack","name":"Meat Pack","price":10},
+  
+  {"id":"tshirt","name":"T-Shirt","price":15},
+  {"id":"jacket","name":"Jacket","price":40},
+  {"id":"jeans","name":"Jeans","price":25},
+  {"id":"boots","name":"Boots","price":30},
+  {"id":"backpack","name":"Backpack","price":80},
+
+  {"id":"tent_small","name":"Small Tent","price":150},
+  {"id":"tent_large","name":"Large Tent","price":300},
+  {"id":"sleeping_bag","name":"Sleeping Bag","price":60},
+  {"id":"camp_chair","name":"Camp Chair","price":20},
+  {"id":"camp_table","name":"Camp Table","price":25},
+
+  {"id":"wood","name":"Wood (10 units)","price":10},
+  {"id":"stone","name":"Stone (10 units)","price":12},
+  {"id":"metal","name":"Metal (5 units)","price":25},
+  {"id":"nails","name":"Nails (50 units)","price":5},
+  {"id":"rope","name":"Rope (10m)","price":15},
+
+  {"id":"pistol","name":"Pistol","price":250},
+  {"id":"rifle","name":"Rifle","price":1200},
+  {"id":"shotgun","name":"Shotgun","price":900},
+  {"id":"ammo_pistol","name":"Pistol Ammo (50)","price":20},
+  {"id":"ammo_rifle","name":"Rifle Ammo (30)","price":50},
+
+  {"id":"small_car","name":"Small Car","price":5000},
+  {"id":"truck","name":"Truck","price":12000},
+  {"id":"motorbike","name":"Motorbike","price":2500},
+  {"id":"quad_bike","name":"Quad Bike","price":3000},
+  {"id":"jeep","name":"Jeep","price":7000},
+
+  {"id":"helmet","name":"Helmet","price":60},
+  {"id":"body_armor","name":"Body Armor","price":400},
+  {"id":"gloves","name":"Gloves","price":25},
+  {"id":"boots_combat","name":"Combat Boots","price":50},
+  {"id":"goggles","name":"Goggles","price":30},
+
+  {"id":"first_aid_kit","name":"First Aid Kit","price":100},
+  {"id":"bandage","name":"Bandage","price":10},
+  {"id":"medkit","name":"Medkit","price":200},
+  {"id":"painkillers","name":"Painkillers","price":30},
+  {"id":"antibiotics","name":"Antibiotics","price":80},
+
+  {"id":"flashlight","name":"Flashlight","price":15},
+  {"id":"batteries","name":"Batteries (5)","price":5},
+  {"id":"knife","name":"Knife","price":50},
+  {"id":"axe","name":"Axe","price":70},
+  {"id":"crowbar","name":"Crowbar","price":40}
+]
